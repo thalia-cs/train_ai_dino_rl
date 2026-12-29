@@ -9,6 +9,11 @@ The game is my [dino-game-ai-env](https://github.com/thalia-cs/dino-game-ai-env)
 If you'd rather see one that learned from a teacher, that's
 [train_ai_dino](https://github.com/thalia-cs/train_ai_dino).
 
+![The AI playing, with the keys it presses in the corner](images/playing.gif)
+
+The two keys in the corner are what it's pressing. Down in mid-air makes it
+drop faster.
+
 ## How good is it?
 
 50 levels it had never seen, each game stopped at 20,000 steps:
@@ -36,7 +41,8 @@ source .venv/bin/activate        # Windows: .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 ```
 
-If you keep the game somewhere else, set `DINO_GAME_DIR` to that folder.
+If you keep the game somewhere else, set `DINO_GAME_DIR` to that folder. If you
+cloned it a while ago, `git pull` it to get the keys in the corner.
 
 ```bash
 python play.py --max-steps 5000   # watch it play (Esc to quit)
