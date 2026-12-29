@@ -1,0 +1,4 @@
+{
+  "algo": "ppo",
+  "frame_skip": 1
+}

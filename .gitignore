@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+runs/
+.DS_Store
+# macOS metadata files that show up when copying to Windows or exFAT drives
+._*
